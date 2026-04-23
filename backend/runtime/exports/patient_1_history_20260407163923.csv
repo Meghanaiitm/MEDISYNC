@@ -1,0 +1,12 @@
+Patient User ID,Patient Username,Appointment ID,Doctor Name,Department,Appointment DateTime,Status,Diagnosis,Prescription,Notes,Next Visit
+4,pat1,6,Dr.Sailaja,General Medicine,2026-04-07 14:30,Completed,Food poisoning,"Zofer, Dompadone","Visit Type: Continous vomitings
+Test: None
+Medicines: Zofer, Dompadone
+Clinical Notes: Liquid diet for 2 days",TBD
+4,pat1,5,Dr.Sailaja,General Medicine,2026-04-06 23:00,Completed,,,,TBD
+4,pat1,3,Dr.Sailaja,General Medicine,2026-04-05 09:00,Completed,,,,TBD
+4,pat1,4,Dr.Sailaja,General Medicine,2026-04-04 18:00,Completed,,,,TBD
+4,pat1,1,Dr.Sailaja,General Medicine,2026-04-03 15:00,Completed,Slight distress due to indigestion,Carbo Vegetabilis,"Visit Type: Slight Stomach Pain
+Test: General Checkup
+Medicines: Carbo Vegetabilis
+Clinical Notes: Proper diet and supplements are recommended",TBD

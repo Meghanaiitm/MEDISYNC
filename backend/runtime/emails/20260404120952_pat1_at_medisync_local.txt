@@ -1,0 +1,5 @@
+Subject: Your MediSync patient history export
+To: pat1@medisync.local
+From: noreply@medisync.local
+
+Your patient history export is ready. File: C:\Users\mrida\Downloads\mad2_codex\MediSync\backend\runtime\exports\patient_1_history_20260404120950.csv

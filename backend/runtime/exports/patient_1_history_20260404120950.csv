@@ -1,0 +1,6 @@
+Patient User ID,Patient Username,Appointment ID,Doctor Name,Department,Appointment DateTime,Status,Diagnosis,Prescription,Notes,Next Visit
+4,pat1,3,Dr.Sailaja,General Medicine,2026-04-05 09:00,Booked,,,,TBD
+4,pat1,1,Dr.Sailaja,General Medicine,2026-04-03 15:00,Completed,Slight distress due to indigestion,Carbo Vegetabilis,"Visit Type: Slight Stomach Pain
+Test: General Checkup
+Medicines: Carbo Vegetabilis
+Clinical Notes: Proper diet and supplements are recommended",TBD
